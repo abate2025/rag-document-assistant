@@ -1,0 +1,5 @@
+# System packages installed with apt at build time (Streamlit Cloud and
+# Hugging Face Spaces both read this file). Needed only for OCR of scanned
+# PDFs (USE_OCR=1). Delete this file to skip OCR entirely.
+tesseract-ocr
+tesseract-ocr-fra

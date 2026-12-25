@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Secrets — never commit
+.env
+.streamlit/secrets.toml
+
+# App-generated data (ephemeral on Streamlit Cloud)
+outputs/
+user_feedback.csv
+flagged/
+uploads/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

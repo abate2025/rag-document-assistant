@@ -1,0 +1,17 @@
+# Python dependencies — sized for the Streamlit Community Cloud free tier
+# (1 vCPU, ~800 MB RAM). Neural embeddings (torch + sentence-transformers,
+# ~250 MB+ at runtime) are intentionally NOT included: the engine detects
+# their absence and falls back to offline LSA (TF-IDF + SVD), which is fast
+# and accurate enough for the workshop corpora. To enable embeddings locally,
+# uncomment the two lines at the bottom.
+streamlit>=1.40
+pymupdf>=1.24.3
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+scipy>=1.11
+pytesseract>=0.3.10
+
+# Optional neural embeddings (better semantic recall, heavier runtime):
+# sentence-transformers>=3.0
+# torch>=2.2
